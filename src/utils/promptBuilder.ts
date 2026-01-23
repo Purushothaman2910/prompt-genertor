@@ -59,14 +59,14 @@ export function createEmptyPromptData(): PromptData {
  */
 export function createExamplePromptData(): PromptData {
   return {
-    role: "senior React developer with expertise in TypeScript and modern frontend architecture",
+    role: "You are a Senior Backend Developer with experience in Node.js security best practices.",
     context:
-      "Building a dashboard application using React 18, TypeScript, and Vite. The project follows a component-based architecture with strict type safety. The team uses functional components with hooks for state management.",
-    task: "Create a reusable data table component that supports sorting, pagination, and row selection. The component should be generic and work with any data type.",
+      "I need to build a REST API using Node.js, Express, and MongoDB for a production application. ",
+    task: "1.Build a REST API using Node.js, Express, and MongoDB.\n2.Create a login API endpoint that authenticates a user using email and password.",
     constraints:
-      "- Use only React hooks (useState, useCallback, useMemo)\n- No external UI libraries allowed\n- Must be fully typed with TypeScript generics\n- Support keyboard navigation for accessibility\n- Handle empty states gracefully",
+      "- Validate input fields \n- Hash password comparison using bcrypt\n- Return proper HTTP status codes\n- Use simple English comments \n- Use mongo DB as DB ",
     output:
-      "Provide the complete TypeScript component code with:\n1. Generic type definitions\n2. Props interface with JSDoc comments\n3. Implementation with all features\n4. Usage example with sample data",
+      "- Provide complete Express route code \n- Add short explanation below the code \n - Complete Project with set up guide",
   };
 }
 
